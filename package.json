@@ -1,0 +1,49 @@
+{
+  "license": "MIT",
+  "name": "ganyx",
+  "version": "0.1.0-dev.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^24.0.0",
+    "npm": ">=10"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "overrides": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "yaml": "2.9.1"
+  },
+  "scripts": {
+    "dev:server": "tsx watch apps/server/src/server.ts",
+    "dev:web": "npm run dev --workspace @ganyx/web",
+    "start": "node dist/apps/server/src/server.js",
+    "test": "tsx --test apps/server/src/*.test.ts packages/contracts/src/*.test.ts",
+    "test:build": "node --test tests/built.test.mjs tests/managed-deployment.test.mjs",
+    "test:docker": "tsx --test tests/docker-actions.test.ts",
+    "api:generate": "tsx apps/server/generate-api.ts",
+    "test:api": "tsx --test apps/server/src/api-contract.test.ts apps/server/src/run-api.test.ts apps/server/src/run-stream.test.ts apps/server/src/channel-api.test.ts apps/server/src/slack.test.ts apps/server/src/gitea.test.ts apps/server/src/approvals.test.ts",
+    "api:types": "npm run api:types --workspace @ganyx/web",
+    "test:web": "tsx --test tests/browser/*.test.ts",
+    "test:browser": "node tests/browser/check.mjs",
+    "benchmark:decisions": "tsx apps/server/benchmark-decisions.ts",
+    "typecheck": "tsc --noEmit",
+    "build:server": "node apps/server/build.mjs",
+    "build:web": "npm run build --workspace @ganyx/web",
+    "build": "npm run build:server && npm run build:web",
+    "admin:bootstrap": "node dist/apps/server/src/admin-bootstrap.js",
+    "start:synax": "node dist/apps/server/src/synax-managed.js"
+  },
+  "devDependencies": {
+    "@playwright/cli": "0.1.22",
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "0.28.2",
+    "tsx": "4.23.15",
+    "typescript": "~5.9.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "license": "MIT",
+  "name": "@ganyx/server",
+  "version": "0.1.0-dev.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts"
+  },
+  "dependencies": {
+    "@cortx/core": "file:vendor/cortx-core-0.2.0.tgz",
+    "@cortx/runtime": "file:vendor/cortx-runtime-0.2.0.tgz",
+    "@cortx/sdk": "file:vendor/cortx-sdk-0.2.0.tgz",
+    "@cortx/server": "file:vendor/cortx-server-0.2.0.tgz",
+    "@ganyx/contracts": "*",
+    "@hono/node-server": "2.1.5",
+    "@hono/zod-openapi": "1.6.3",
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@nerax-ai/logger": "file:vendor/nerax-ai-logger-0.2.0.tgz",
+    "@nerax-ai/plugin": "file:vendor/nerax-ai-plugin-0.2.0.tgz",
+    "@nerax-ai/storage": "file:vendor/nerax-ai-storage-0.2.0.tgz",
+    "@synax-ai/core": "file:vendor/synax-ai-core-0.2.1.tgz",
+    "@synax-ai/provider-anthropic": "file:vendor/synax-ai-provider-anthropic-0.2.0.tgz",
+    "@synax-ai/provider-openai-chat": "file:vendor/synax-ai-provider-openai-chat-0.2.0.tgz",
+    "@synax-ai/provider-openai-responses": "file:vendor/synax-ai-provider-openai-responses-0.2.0.tgz",
+    "@synax-ai/sdk": "file:vendor/synax-ai-sdk-0.2.1.tgz",
+    "@synax-ai/server": "file:vendor/synax-ai-server-0.2.1.tgz",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "argon2": "0.45.1",
+    "better-sqlite3": "13.0.3",
+    "fflate": "0.8.4",
+    "hono": "4.13.13",
+    "undici": "8.12.2"
+  }
+}

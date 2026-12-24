@@ -1,0 +1,131 @@
+[
+  {
+    "name": "@nerax-ai/logger",
+    "version": "0.2.0",
+    "archive": "nerax-ai-logger-0.2.0.tgz",
+    "sourceCommit": "b031210c6b398df134ad0f67cc41d80b38f1d6da",
+    "dependencyUpdates": {},
+    "sha256": "c0dcb73d80f8867a1211c6242c5ea33ec2e89cfc332e8f46651c1d9dd39d304a"
+  },
+  {
+    "name": "@nerax-ai/storage",
+    "version": "0.2.0",
+    "archive": "nerax-ai-storage-0.2.0.tgz",
+    "sourceCommit": "b031210c6b398df134ad0f67cc41d80b38f1d6da",
+    "dependencyUpdates": {},
+    "sha256": "efafaadc4b7cf4ddbc09671414a1f880d69d1ceaa46861b52c085290168d8d56"
+  },
+  {
+    "name": "@nerax-ai/plugin",
+    "version": "0.2.0",
+    "archive": "nerax-ai-plugin-0.2.0.tgz",
+    "sourceCommit": "b031210c6b398df134ad0f67cc41d80b38f1d6da",
+    "dependencyUpdates": {},
+    "sha256": "ce114d27d9b29114ba0b706a6d1e53d7f878c74331b79967948c561333dcbce7"
+  },
+  {
+    "name": "@cortx/sdk",
+    "version": "0.2.0",
+    "archive": "cortx-sdk-0.2.0.tgz",
+    "sourceCommit": "e3bda1c77c03960a2209995e750707e1a0944e1f",
+    "dependencyUpdates": {},
+    "sha256": "0800d6ca524ace85a3bdc68a037bc79a82bed5d1a26c8c770ce6a95d559e3212",
+    "originalArchiveSha256": "4fc58b7f23ecbc3513bf6382f3bc8a703efd5fcdf7532b4d5d2bc6bf59f3bf04"
+  },
+  {
+    "name": "@cortx/core",
+    "version": "0.2.0",
+    "archive": "cortx-core-0.2.0.tgz",
+    "sourceCommit": "e3bda1c77c03960a2209995e750707e1a0944e1f",
+    "dependencyUpdates": {},
+    "sha256": "b892398996daffc62dd90f17129a8a5a492d7fda89c108a96f69dd69ee9ffcea",
+    "originalArchiveSha256": "0488dc68b1688f4c404901cd8facd02d8b3ccb36a137721d908557e9bc05def5"
+  },
+  {
+    "name": "@cortx/runtime",
+    "version": "0.2.0",
+    "archive": "cortx-runtime-0.2.0.tgz",
+    "sourceCommit": "e3bda1c77c03960a2209995e750707e1a0944e1f",
+    "dependencyUpdates": {
+      "@modelcontextprotocol/sdk": "1.32.1",
+      "yaml": "2.9.1"
+    },
+    "sha256": "eecd46e04f79e019ecd47020c8960cbd60c488e781d619b1bc92d4079c8337cf",
+    "originalArchiveSha256": "99474a9b7d5b58b9123b0c1d031b40538d93756f17594c99582c56962861e7d0"
+  },
+  {
+    "name": "@cortx/server",
+    "version": "0.2.0",
+    "archive": "cortx-server-0.2.0.tgz",
+    "sourceCommit": "e3bda1c77c03960a2209995e750707e1a0944e1f",
+    "dependencyUpdates": {},
+    "sha256": "26e376e809c30499585267e077bd25be390ace0d92d6b113dd387c9b212fe0e9",
+    "originalArchiveSha256": "984e66e33aa59a53e528df569d5e3e8dbe92e5521561ede2bc796d819bd53a8a"
+  },
+  {
+    "name": "@cortx/client",
+    "version": "0.2.0",
+    "archive": "cortx-client-0.2.0.tgz",
+    "sourceCommit": "e3bda1c77c03960a2209995e750707e1a0944e1f",
+    "dependencyUpdates": {},
+    "sha256": "0e431d427d64242476cbd8c3f7f27aa424dcc49b0d33738cddce2edf0c01e190",
+    "originalArchiveSha256": "5c7f769c418aeaaad81fd35c4d06cd462f6277491834aaa6fe5d256312a42adb"
+  },
+  {
+    "name": "@synax-ai/sdk",
+    "version": "0.2.1",
+    "archive": "synax-ai-sdk-0.2.1.tgz",
+    "sourceCommit": "d80ae02180297173de7f8cd08c508aa797d5ff8b",
+    "sourceVersion": "0.2.0",
+    "readmeCommit": "3182869b64f94e7e0711b7e1186e03a1eebbe24e",
+    "dependencyUpdates": {},
+    "sha256": "3a9a86b5332223c9c43d461d0e1181f69aeefbb25b093a4456ac0763fb2c6bfd"
+  },
+  {
+    "name": "@synax-ai/core",
+    "version": "0.2.1",
+    "archive": "synax-ai-core-0.2.1.tgz",
+    "sourceCommit": "d80ae02180297173de7f8cd08c508aa797d5ff8b",
+    "sourceVersion": "0.2.0",
+    "readmeCommit": "3182869b64f94e7e0711b7e1186e03a1eebbe24e",
+    "dependencyUpdates": {},
+    "sha256": "9756a915b525f53c9849d4de72199d02ab3b5eace27de10c56718af73c779a2b"
+  },
+  {
+    "name": "@synax-ai/provider-openai-chat",
+    "version": "0.2.0",
+    "archive": "synax-ai-provider-openai-chat-0.2.0.tgz",
+    "sourceCommit": "d60a6ee1b6f0002a394628051335ca17ce49e811",
+    "dependencyUpdates": {},
+    "sha256": "d9f3eb1edeb3df1765ed9d9fb8ef5d0285ee8ed8a8210465b96e38d931161a4c",
+    "originalArchiveSha256": "575e1114a42e05527f3a6c49fc149fb89c10218ffce6b7274bf2e50302fc3012"
+  },
+  {
+    "name": "@synax-ai/provider-openai-responses",
+    "version": "0.2.0",
+    "archive": "synax-ai-provider-openai-responses-0.2.0.tgz",
+    "sourceCommit": "d60a6ee1b6f0002a394628051335ca17ce49e811",
+    "dependencyUpdates": {},
+    "sha256": "f2652a4e588a4d03515ae5c581c6aa379c39dfb92bee3fdd1e8f10911712649a",
+    "originalArchiveSha256": "16c9908e5eeb27d756173aa0cb577e1ecccf34bd7a151c4445536739e3d02848"
+  },
+  {
+    "name": "@synax-ai/provider-anthropic",
+    "version": "0.2.0",
+    "archive": "synax-ai-provider-anthropic-0.2.0.tgz",
+    "sourceCommit": "d60a6ee1b6f0002a394628051335ca17ce49e811",
+    "dependencyUpdates": {},
+    "sha256": "3ed2bdaff8bb6df8eb9adf285bf4c04fb5c0c0df403d4ff504e5983ee5c58d36",
+    "originalArchiveSha256": "245772289080d715fc04452163a827823f6ccfc39e845b06e5557ebebd270fa3"
+  },
+  {
+    "name": "@synax-ai/server",
+    "version": "0.2.1",
+    "archive": "synax-ai-server-0.2.1.tgz",
+    "sourceCommit": "d80ae02180297173de7f8cd08c508aa797d5ff8b",
+    "sourceVersion": "0.2.0",
+    "readmeCommit": "3182869b64f94e7e0711b7e1186e03a1eebbe24e",
+    "dependencyUpdates": {},
+    "sha256": "046c0f2d027ea8a0a23933a4eec0363d3b2c86aefdde7f07ba1d0599e1b7f769"
+  }
+]

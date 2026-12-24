@@ -1,0 +1,20 @@
+{
+  "license": "MIT",
+  "name": "@ganyx/web",
+  "version": "0.1.0-dev.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --host 127.0.0.1 --port 5180 --strictPort", "build": "vite build", "api:types": "openapi-typescript ../../docs/openapi.json -o src/api.generated.ts" },
+  "dependencies": {
+    "@ganyx/contracts": "*",
+    "@cortx/client": "file:../server/vendor/cortx-client-0.2.0.tgz",
+    "@cortx/sdk": "file:../server/vendor/cortx-sdk-0.2.0.tgz",
+    "openapi-fetch": "0.17.0",
+    "@base-ui/react": "1.9.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1"
+  },
+  "devDependencies": { "@vitejs/plugin-react": "6.1.2", "unocss": "66.11.0", "vite": "8.3.4", "openapi-typescript": "7.13.0" }
+}
